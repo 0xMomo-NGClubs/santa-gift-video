@@ -1,0 +1,4 @@
+interface:
+  display_name: "圣诞老人送礼物"
+  short_description: "选一个开场和一份礼物，制作圣诞惊喜短片、参考图和视频提示词"
+  default_prompt: "用 $santa-gift-video 帮我做一个圣诞老人送礼物的短视频，先让我选开场和礼物。"
